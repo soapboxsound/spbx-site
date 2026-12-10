@@ -99,9 +99,14 @@
     const cubeBox = sculpt.getBoundingClientRect();
     const restCenter = cubeBox.top - currentLift + cubeBox.height / 2;
     const target = brandBox.top + brandBox.height * 0.55;
-    const nextLift = Math.round(target - restCenter) + 'px';
+    const nextLiftPx = Math.round(target - restCenter);
+    const nextLift = nextLiftPx + 'px';
     if (root.style.getPropertyValue('--cube-lift') !== nextLift) {
       root.style.setProperty('--cube-lift', nextLift);
+    }
+    if (room === 'about') {
+      const cover = Math.round(cubeBox.bottom - currentLift + nextLiftPx + 56);
+      root.style.setProperty('--cube-cover', cover + 'px');
     }
   }
 
