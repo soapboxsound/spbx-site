@@ -31,7 +31,7 @@
 
   function roomFromHash() {
     const h = (location.hash || '#home').replace('#', '');
-    if (h === 'work' && !SHOWCASE_READY) {
+    if (h === 'stack' || (h === 'work' && !SHOWCASE_READY)) {
       try { history.replaceState(null, '', location.pathname + location.search + '#home'); } catch (e) {}
       return 'home';
     }
@@ -151,6 +151,7 @@
     el.addEventListener('click', (e) => {
       const room = el.getAttribute('data-room');
       if (!views[room]) return;
+      if (room === 'stack') return;
       if (room === 'work' && !SHOWCASE_READY) return;
       e.preventDefault();
       const showcase = el.hasAttribute('data-showcase');
