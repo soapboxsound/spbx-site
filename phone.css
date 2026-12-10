@@ -41,6 +41,13 @@ html.is-phone body.is-cube-up .chamber {
 html.is-phone body.is-cube-up .sculpture {
   margin-bottom: 16px !important;
 }
+html.is-phone body.is-about .sculpture {
+  z-index: 8 !important;
+  margin-bottom: -72px !important;
+}
+html.is-phone body.is-about #view-about.is-on {
+  padding-top: 72px;
+}
 html.is-phone .brand img {
   width: min(236px, 64vw) !important;
 }
@@ -103,6 +110,26 @@ html.is-phone #view-about .about-lead {
 html.is-phone .about-close {
   font-size: 22px !important;
   margin-top: 16px !important;
+}
+html.is-phone .brand-xp {
+  margin-top: 26px !important;
+  padding-bottom: 8px;
+}
+html.is-phone .brand-xp-list {
+  gap: 12px 14px !important;
+}
+html.is-phone .brand-xp-list li {
+  width: auto !important;
+  height: 28px !important;
+}
+html.is-phone .brand-xp-list img {
+  height: 22px !important;
+  width: auto !important;
+  max-width: 108px !important;
+  max-height: none !important;
+}
+html.is-phone .brand-xp-list li.is-name {
+  width: auto !important;
 }
 html.is-phone .mail-note {
   margin-top: 0 !important;
