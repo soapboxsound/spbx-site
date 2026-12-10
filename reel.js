@@ -572,7 +572,7 @@
   function stage() {
     if (live) return;
     document.body.classList.add('is-reel');
-    cube.dataset.speed = REST_SPEED;
+    cube.dataset.speed = '0';
     paintWindow();
   }
 
