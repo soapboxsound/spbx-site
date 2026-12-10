@@ -105,8 +105,10 @@
       root.style.setProperty('--cube-lift', nextLift);
     }
     if (room === 'about') {
-      const cover = Math.round(cubeBox.bottom - currentLift + nextLiftPx + 56);
+      const fade = 150;
+      const cover = Math.round(cubeBox.bottom - currentLift + nextLiftPx + fade);
       root.style.setProperty('--cube-cover', cover + 'px');
+      root.style.setProperty('--cube-fade', fade + 'px');
     }
   }
 
