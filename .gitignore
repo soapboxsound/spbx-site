@@ -1,4 +1,9 @@
 .DS_Store
-reel-private/
+reel-private/*
+!reel-private/jazzercise.mp4
+!reel-private/brunch.mp4
+!reel-private/homecoming.mp4
+!reel-private/neworleans.mp4
+!reel-private/puppy.mp4
 Reel Files/
 stems-private/

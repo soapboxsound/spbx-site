@@ -34,11 +34,11 @@
     left: 'cf-left'
   };
   const PIECES = [
+    { id: 'jazzercise', brand: 'Jazzercise', title: 'Believe In You.', song: '', artist: '', company: '', composer: '', agency: '', src: 'reel-private/jazzercise.mp4' },
     { id: 'brunch', brand: 'American Express', title: 'Brunch.', song: '', artist: '', company: '', composer: '', agency: '', src: 'reel-private/brunch.mp4' },
     { id: 'homecoming', brand: 'American Express', title: 'Homecoming.', song: '', artist: '', company: '', composer: '', agency: '', src: 'reel-private/homecoming.mp4' },
     { id: 'neworleans', brand: 'American Express', title: 'New Orleans.', song: '', artist: '', company: '', composer: '', agency: '', src: 'reel-private/neworleans.mp4' },
-    { id: 'puppy', brand: 'American Express', title: 'Puppy.', song: '', artist: '', company: '', composer: '', agency: '', src: 'reel-private/puppy.mp4' },
-    { id: 'exxon', brand: 'ExxonMobil', title: 'Exxon.', song: '', artist: '', company: '', composer: '', agency: '', src: 'reel-private/exxon.mp4' }
+    { id: 'puppy', brand: 'American Express', title: 'Puppy.', song: '', artist: '', company: '', composer: '', agency: '', src: 'reel-private/puppy.mp4' }
   ];
   const COUNT = PIECES.length;
   const SLOTS = Math.min(4, COUNT);
