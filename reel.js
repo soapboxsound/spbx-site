@@ -164,7 +164,8 @@
     vid.preload = 'auto';
     vid.setAttribute('playsinline', '');
     vid.addEventListener('loadeddata', () => {
-      if (vid.currentTime === 0) vid.currentTime = 0.05;
+      if (!vid.paused || vid.currentTime > 0.2) return;
+      try { vid.currentTime = 0.35; } catch (err) {}
     });
     faceEl.appendChild(vid);
     return vid;
@@ -179,8 +180,10 @@
     vid.dataset.id = piece.id;
     vid.src = piece.src;
     vid.muted = true;
-    const play = vid.play();
-    if (play && play.catch) play.catch(() => {});
+    if (live) {
+      const play = vid.play();
+      if (play && play.catch) play.catch(() => {});
+    } else vid.pause();
   }
 
   function takenIndices() {
@@ -566,6 +569,15 @@
     window.setTimeout(finish, 720);
   }
 
+  function stage() {
+    if (live) return;
+    document.body.classList.add('is-reel');
+    cube.dataset.speed = REST_SPEED;
+    paintWindow();
+  }
+
+  window.spbxReelStage = stage;
+
   function begin() {
     if (live) return;
     live = true;
@@ -729,5 +741,5 @@
     }
   });
 
-  if (document.body.classList.contains('is-work')) window.spbxReelBegin();
+  if (document.body.classList.contains('is-work')) window.spbxReelStage();
 })();

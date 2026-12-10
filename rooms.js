@@ -122,7 +122,7 @@
     });
     if (typeof window.spbxBooth === 'function') window.spbxBooth(room === 'booth');
     if (typeof window.spbxReel === 'function') window.spbxReel(room === 'work');
-    if (room === 'work' && SHOWCASE_READY && typeof window.spbxReelBegin === 'function') window.spbxReelBegin();
+    if (room === 'work' && SHOWCASE_READY && typeof window.spbxReelStage === 'function') window.spbxReelStage();
     if (typeof window.spbxSeq === 'function') window.spbxSeq(room === 'seq');
     if (typeof window.spbxStack === 'function') window.spbxStack(room === 'stack');
 
@@ -155,13 +155,7 @@
       if (room === 'stack') return;
       if (room === 'work' && !SHOWCASE_READY) return;
       e.preventDefault();
-      const showcase = el.hasAttribute('data-showcase');
       setRoom(room);
-      if (showcase && room === 'work') {
-        window.setTimeout(() => {
-          if (typeof window.spbxReelBegin === 'function') window.spbxReelBegin();
-        }, 160);
-      }
     });
   });
 
