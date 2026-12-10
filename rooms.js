@@ -122,6 +122,7 @@
     });
     if (typeof window.spbxBooth === 'function') window.spbxBooth(room === 'booth');
     if (typeof window.spbxReel === 'function') window.spbxReel(room === 'work');
+    if (room === 'work' && SHOWCASE_READY && typeof window.spbxReelBegin === 'function') window.spbxReelBegin();
     if (typeof window.spbxSeq === 'function') window.spbxSeq(room === 'seq');
     if (typeof window.spbxStack === 'function') window.spbxStack(room === 'stack');
 

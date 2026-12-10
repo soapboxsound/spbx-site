@@ -24,7 +24,7 @@
 
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const REST_SPEED = cube.dataset.speed || '0.28';
-  const REEL_SPEED = '-0.2';
+  const REEL_SPEED = '-0.15';
   const FACE_ORDER = ['front', 'right', 'back', 'left'];
   const FACE_CYCLE = ['front', 'right', 'back', 'left'];
   const FACE_CLASS = {
@@ -729,5 +729,5 @@
     }
   });
 
-  if (document.body.classList.contains('is-work')) window.spbxReel(true);
+  if (document.body.classList.contains('is-work')) window.spbxReelBegin();
 })();
