@@ -163,6 +163,9 @@
       if (room === 'work' && !SHOWCASE_READY) return;
       e.preventDefault();
       setRoom(room);
+      if (room === 'work' && el.hasAttribute('data-showcase') && typeof window.spbxReelBegin === 'function') {
+        window.spbxReelBegin();
+      }
     });
   });
 
